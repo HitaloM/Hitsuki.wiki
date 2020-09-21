@@ -11,7 +11,6 @@
 - Fully asynchronous
 - Fully open-source
 - Frequently updated
-- AllMight respects your data privacy, we constantly improving privacy and security in Misaki
 
 Add AllMight to your chat:
 - [AllMight Bot](https://t.me/AllMightRobot)
