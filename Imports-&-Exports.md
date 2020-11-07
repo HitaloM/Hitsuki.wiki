@@ -17,4 +17,4 @@ You can backup chat settings before editing something.
 For example if you want to copy notes or rules between chats you can do it.
 
 ## Moving from AllMight
-Misaki has own exports format which may not be compatible with other bots. Developers can intregrate AllMight's format in their bot without any hassle.
+AllMight has own exports format which may not be compatible with other bots. Developers can intregrate AllMight's format in their bot without any hassle.
