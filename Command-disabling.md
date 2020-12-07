@@ -1,5 +1,4 @@
-
-Sometimes you can just bored that users spamming with specify AllMight's command, that's why disabling exits, with disabling you can easily disable most commands.
+Sometimes you can just bored that users spamming with specify Hitsuki's command, that's why disabling exits, with disabling you can easily disable most commands.
 
 ## Available commands
 - `/disable (command)`: Disables command
@@ -7,4 +6,3 @@ Sometimes you can just bored that users spamming with specify AllMight's command
 - `/disableable`: Show disable-able commands
 - `/disabled`: Show disabled commands in this chat
 - `/enableall`: Enables all disabled commands in chat
-{.grid-list}
